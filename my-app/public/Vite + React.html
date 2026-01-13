@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<!-- saved from url=(0022)http://localhost:5173/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="emotion-insertion-point" content="">
+    <script type="module">import { injectIntoGlobalHook } from "/@react-refresh";
+injectIntoGlobalHook(window);
+window.$RefreshReg$ = () => {};
+window.$RefreshSig$ = () => (type) => type;</script>
+
+    <script type="module" src="./Vite + React_files/client"></script>
+
+    
+    <link rel="icon" type="image/svg+xml" href="http://localhost:5173/vite.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vite + React</title>
+  <style type="text/css" data-vite-dev-id="/home/youx/youxlab-treino-git/tabela-db-json/src/index.css">:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+</style><style type="text/css" data-vite-dev-id="/home/youx/youxlab-treino-git/tabela-db-json/src/componentes/Form.module.css">label {
+    margin-bottom: .6em;
+    font-weight: bold;
+    color: white;
+}
+
+input {
+    padding: .7em;
+   border-radius: 5px;
+   border: none;
+   border-color:#7b7b7b;
+   width: 300px;
+}
+
+div {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1em;
+    padding: 10px;
+}</style><style type="text/css" data-vite-dev-id="/home/youx/youxlab-treino-git/tabela-db-json/src/componentes/Tabela.module.css">._table_6rcn7_1 {
+  width: 100%;
+  margin-left: 350px;
+  margin-top: -458px;
+  border: 1px solid white;
+  border-collapse: initial;
+}
+
+table td, tr, th{
+  border-collapse: initial;
+  border: 1px solid white;
+}
+
+._btn_6rcn7_14 {
+  width: auto;
+  font-size: smaller;
+  padding: 3px;
+  align-items: center;
+  text-align: center;
+  background-color: transparent;
+  border: none;
+  transition: none;
+}
+
+._btn_6rcn7_14:hover {
+  transform: scale(1.05);
+  background-color: transparent;
+}
+
+._th_6rcn7_30 {
+  font-weight: bold;
+  color: white;
+}
+
+._td_6rcn7_35 {
+  color: white;
+}
+
+/* .title {
+  margin-left: 100%;
+  margin-top: -500px;
+} */
+
+._buttonSellection_6rcn7_44{
+  margin-left: 120%;
+  margin-top: 10px;
+}
+
+._tdSelecionar_6rcn7_49{
+  padding: 0;
+  width: 10px;
+}
+
+._buttonApagarSelecionados_6rcn7_54{
+  width: auto;
+  font-size: small;
+  padding: 5px;
+  background-color: transparent;
+}
+
+._input_6rcn7_61 {
+  width: 20px;
+}</style><style type="text/css" data-vite-dev-id="/home/youx/youxlab-treino-git/tabela-db-json/src/componentes/Modal.module.css">._modal_1mp5d_1 {
+    background-color: transparent;
+}
+
+._btn_modal_1mp5d_5{
+  width: auto;
+  font-size: smaller;
+  padding: 3px;
+  align-items: center;
+  text-align: center;
+  background-color: transparent;
+  border: none;
+  transition: none;
+  width: 28px;
+  margin-top: 15px;
+}
+
+._btn_modal_1mp5d_5:hover {
+    transform: scale(1.05);
+    background-color: transparent;
+}
+
+._modal_edit_1mp5d_23 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff86;
+}
+
+._modal_cont_1mp5d_35 {
+    background-color: #386651;
+    border: 10px solid white;
+    align-items: center;
+    height: auto;
+    width: 500px;
+    border-radius: 5px;
+}
+
+._btn_fechar_1mp5d_44 {
+    background-color: #7c9284;
+    color: white;
+    border: none;
+    font-size: small;
+    width: 100%;
+}
+
+._btn_salvar_1mp5d_52 {
+    background-color: #7c9284;
+    color: white;
+    border: none;
+    font-size: small;
+    width: 100%;
+    display: flex;
+}
+
+._btn_info_1mp5d_61 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 3em;
+}
+
+._title_1mp5d_70 {
+    background-color: white;
+    margin-top: -10px;
+    text-align: center;
+    color: #386651;
+    width: 530px;
+}
+</style><style type="text/css" data-vite-dev-id="/home/youx/youxlab-treino-git/tabela-db-json/src/App.module.css">body {
+    background-color: #FFB8E0;
+    background-image: radial-gradient(circle, #6b967b, #386651);
+}
+
+button {
+    background-color: #7c9284;
+    color: #fff;
+    padding: 0.7em 1.2em;
+    text-decoration: none;
+    transition: 0.5s;
+    cursor: pointer;
+    border-color: #205781;
+    width: 150px;
+    border-radius: 5px;
+    border: none;
+}
+
+button:hover {
+    color: #386651;
+}
+
+h2 {
+    color: white;
+}
+</style><style data-emotion="css" data-s="">.css-1s1d1fx-MuiSvgIcon-root{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:1em;height:1em;display:inline-block;-webkit-flex-shrink:0;-ms-flex-negative:0;flex-shrink:0;-webkit-transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:currentColor;font-size:1.5rem;font-size:large;color:white;background-color:transparent;}</style></head>
+  <body cz-shortcut-listen="true">
+    <div id="root"><h2>Novo Cadastro</h2><div><label>Nome</label><input type="text" value="" name="name"></div><div><label>Idade</label><input type="number" value="" name="name"></div><div><label>Estado Civil</label><input type="text" value="" name="name"></div><div><label>CPF</label><input maxlength="14" type="text" value="" name="name"></div><button>Salvar</button><div class="_modal_1mp5d_1"></div><div><table class="_table_6rcn7_1"><thead class="_th_6rcn7_30"><tr><th>NOME</th><th>IDADE</th><th>ESTADO CIVIL</th><th>CPF</th><th>EDITAR</th><th>APAGAR</th><th>SELECIONAR</th></tr></thead><tbody><tr class="_td_6rcn7_35"><td>Rodrigo</td><td>20</td><td>casado</td><td>878.787.878-78</td><td><button class="_btn_6rcn7_14"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1s1d1fx-MuiSvgIcon-root" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="EditIcon"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34a.996.996 0 0 0-1.41 0l-1.83 1.83 3.75 3.75z"></path></svg></button></td><td><button class="_btn_6rcn7_14"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1s1d1fx-MuiSvgIcon-root" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="DeleteOutlineIcon"><path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6zM8 9h8v10H8zm7.5-5-1-1h-5l-1 1H5v2h14V4z"></path></svg></button></td><td style="
+    width: 5px;
+"><input id="" type="checkbox" name="" style="
+    width: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+"></td></tr><tr class="_td_6rcn7_35"><td>Luiz</td><td>12</td><td>solteiro</td><td>121.212.121-21</td><td><button class="_btn_6rcn7_14"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1s1d1fx-MuiSvgIcon-root" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="EditIcon"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34a.996.996 0 0 0-1.41 0l-1.83 1.83 3.75 3.75z"></path></svg></button></td><td><button class="_btn_6rcn7_14"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1s1d1fx-MuiSvgIcon-root" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="DeleteOutlineIcon"><path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6zM8 9h8v10H8zm7.5-5-1-1h-5l-1 1H5v2h14V4z"></path></svg></button></td><td><input id="" type="checkbox" name=""></td></tr><tr class="_td_6rcn7_35"><td>Davi</td><td>10</td><td>solteiro</td><td>909.090.998-97</td><td><button class="_btn_6rcn7_14"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1s1d1fx-MuiSvgIcon-root" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="EditIcon"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34a.996.996 0 0 0-1.41 0l-1.83 1.83 3.75 3.75z"></path></svg></button></td><td><button class="_btn_6rcn7_14"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1s1d1fx-MuiSvgIcon-root" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="DeleteOutlineIcon"><path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6zM8 9h8v10H8zm7.5-5-1-1h-5l-1 1H5v2h14V4z"></path></svg></button></td><td><input id="" type="checkbox" name=""></td></tr><tr class="_td_6rcn7_35"><td>iza</td><td>12</td><td>solteiro</td><td>123.456.789-09</td><td><button class="_btn_6rcn7_14"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1s1d1fx-MuiSvgIcon-root" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="EditIcon"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34a.996.996 0 0 0-1.41 0l-1.83 1.83 3.75 3.75z"></path></svg></button></td><td><button class="_btn_6rcn7_14"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1s1d1fx-MuiSvgIcon-root" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="DeleteOutlineIcon"><path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6zM8 9h8v10H8zm7.5-5-1-1h-5l-1 1H5v2h14V4z"></path></svg></button></td><td><input id="" type="checkbox" name=""></td></tr></tbody></table></div></div>
+    <script type="module" src="./Vite + React_files/main.jsx"></script>
+  
+
+</body></html>

@@ -1,0 +1,11 @@
+h2 {
+    color: #AA60C8;
+    text-align: center;
+}
+
+label {
+    color: #7b7b7b;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
